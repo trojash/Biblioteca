@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Personal</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <main>
+            <h2>
+                Registrar un nuevo libro
+            </h2>
+            <p>
+                Ingrese los detalles del libro a agregar
+            </p>
+            <br>
+            <form>
+                <div class="form-group">
+                    <label>Titulo del libro:
+                        <input type="text" id="tituloLibro" placeholder="Ingrese un titulo" required>
+                    </label>
+                </div>
+                <br>
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label>Autor:
+                            <input type="text" id="autorLibro" placeholder="Ingrese un autor/a" required>
+                        </label>
+                    </div>
+                    <br>
+                    <div class="form-group">
+                        <label>Año de publicación:
+                            <input type="date" id="publicacionLibro" placeholder="Ingrese una fecha" required>
+                        </label>
+                    </div>
+                </div>
+                <br>
+                <div>
+                    <button type="button" id="btn-guardar-unico">Añadir Libro</button>
+                </div>
+                <br>
+                </form>
+            <section class="catalog-container">
+                <div class="catalog-header-row">
+                    <h2>Listado de Libros</h2>
+
+                    <div class="catalog-actions-bar">
+                        <button type="button" class="bulk-btn select-all-btn" id="edit-mode-btn">✏️ Editar libro</button>
+                        <button type="button" class="bulk-btn clear-all-btn" id="clear-all-btn">🗑️ Eliminar libro</button>
+                    </div>
+                </div>
+
+                <div class="book-grid" id="book-grid">
+                    <!-- JavaScript renders your registration cards inside here -->
+                </div>
+            </section>
+        </main>
+    </div>
+        <script src="/js/script.js"></script>
+</body>
+
+</html>
